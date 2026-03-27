@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Tapenádě
+  </title>
+  <style>
+.tab-switch, .tabs p { display: none; }
+ 
+#Popis:checked ~ .Popis {display: block; }
+#Složení:checked ~ .Složení {display: block; }
+#Historie:checked ~ .Historie {display: block; }
+body {margin: 0; }
+section {
+ 
+    background-color: aqua;
+    padding: 12px;
+}
+h1 {text-align: center; }
+.tabs {
+max-width: 800px;
+margin: 60px auto 120px auto;
+}
+.tabs p{
+padding: 12px;
+background-color: goldenrod;
+border: 5px solid saddlebrown;
+border-radius: 24px;
+margin: 0;
+font-size: 24px;
+line-height: 150%;
+}
+img { float: left; height: 100px; }
+.tab-head {
+   
+   padding: 12px;
+   background-color: goldenrod;
+   border: 5px solid saddlebrown;
+   border-radius: 24px 24px 0 0;
+   display: inline-block;
+   position: relative;
+   top: 5px;
+   left: 20px;
+   cursor: pointer;
+   }
+   .tab-switch:checked + label {border-bottom-color
+    :goldenrod ;}
+  .Jarda{background-color:purple;}
+.gradient{background: linear-gradient(aqua, purple);height: 100px;}
+
+ 
+ 
+.akordeon p {
+  max-height: 0;
+  overflow: hidden;
+  background-color: purple;
+  color: rgb(255, 255, 255);
+max-width: 800px;
+padding: 0 12px;
+margin:  0 auto;
+transition: all 1s ease;
+ 
+ 
+}
+input[type="checkbox"]:checked + p { max-height: 500px; }
+ 
+.akordeon input{display: none;}
+.akordeon label {cursor: pointer;
+    overflow: hidden;
+  background: linear-gradient(cadetblue,purple,cadetblue
+  );
+  color: rgb(255, 255, 255);
+  display: block;
+  max-width: 800px;
+  padding: 12px;
+  margin: auto
+ 
+ 
+}
+ .druha{background-color: rgb(170, 54, 170);
+}
+  
+  
+  
+  
+  
+  
+  
+  
+  </style>
+
+ 
+</head>
+<body>
+    <section>
+        <h1>
+            Tapenáda
+        </h1>
+ 
+        <div class="tabs">
+<input type="radio" name="tab-switch" class="tab-switch" id="Popis">
+<label class="tab-head" for="Popis">Popis</label>
+<input type="radio" name="tab-switch" class="tab-switch" id="Složení">
+<label class="tab-head" for="Složení">Složení</label>
+<input type="radio" name="tab-switch" class="tab-switch" id="Historie">
+<label class="tab-head" for="Historie">Historie</label>
+<p class="Popis">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Tapenade.jpg">
+    Tapenáda (francouzsky tapenade) je pokrm francouzské kuchyně, populární zejména v jižní části země. Název pochází z provensálského výrazu pro kapary – tapenas.
+</p>
+<p class="Složení">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Tapenade_dans_un_mortier.jpg/960px-Tapenade_dans_un_mortier.jpg">Tapenáda má podobu pasty z rozmělněných vypeckovaných oliv, kapar, ančoviček a olivového oleje, může se přidat také česnek, citronová šťáva, piniové oříšky, provensálské koření, černý pepř nebo chilli paprička. Existují dva základní druhy: černá tapenáda (tapenade noire) z černých oliv a zelená tapenáda (tapenade verte) ze zelených oliv.[1] Připravuje se také tapenáda ze sušených rajčat.
+ 
+
+</p>
+<p class="Historie">
+
+    Jako předchůdce tapenády je zmiňován recept Olivarium conditurae, kaše z oliv, celerové nati a routy vonné, o které se zmiňuje již Columella v prvním století našeho letopočtu.[3] Šéfkuchař a spisovatel Jean-Baptiste Reboul uvádí, že první moderní tapenáda byla připravena okolo roku 1880 v restauraci La Maison Dorée v Marseille.
+
+
+ 
+ 
+ 
+</p>
+ 
+ 
+ 
+</p>
+ 
+ 
+ 
+ 
+ 
+ 
+        </div>
+    </section>
+    <div class="gradient"></div>
+    <section class="Jarda">
+      <section class="druha">
+
+
+        <div class="akordeon">
+            <label for="legenda">Využití</label>
+            <input type="checkbox" name="checkbox" id="legenda">
+            <p class="popis">Tapenáda se v gastronomii používá jako pomazánka nebo dochucovadlo. Nejčastěji se podává s pečivem, například s bageta nebo toast, ale může sloužit také jako dip k zelenině, součást sendvičů nebo doplněk k různým pokrmům z masa či ryb. Díky své výrazné chuti se používá spíše v menším množství jako chuťový akcent celého jídla.
+    
+    
+            </p>
+            <label for="pozadi">Původ</label>
+            <input type="checkbox" name="checkbox" id="pozadi">
+           
+            <p class="pozadi">Tapenáda je tradiční středomořská pomazánka pocházející z oblasti Provence. Její název vychází z provensálského slova „tapeno“, které označuje kapary, jednu z důležitých surovin této speciality. Základ tapenády tvoří především olivy, k nimž se přidávají kapary, často také ančovičky a kvalitní olivový olej. Podle konkrétního receptu se může doplnit také česnek nebo citronová šťáva. Všechny ingredience se rozmixují nebo rozdrtí na hustou pastu, která má výraznou aromatickou chuť.
+               
+            </p>
+    
+    
+            <label for="priprava">příprava</label>
+            <input type="checkbox" name="checkbox" id="priprava">
+            <p class="priprava">Z výživového hlediska je tapenáda poměrně energeticky bohatá, protože obsahuje větší množství tuků z oliv a olivového oleje. Tyto tuky jsou však převážně nenasycené, což znamená, že jsou pro lidské tělo obecně příznivější než tuky živočišného původu. Olivy navíc obsahují antioxidanty a některé minerální látky. Nevýhodou může být vyšší obsah soli, který pochází především z oliv, kapar a ančoviček.
+               
+            </p>
+    
+    
+    
+        </div>
+    
+    
+    </section>
+     
+
+
+
+
+
+
+
+
+    </section>
+ 
+</body>
+</html>

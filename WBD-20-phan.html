@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS transformace</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html {
+      color: rgb(204, 175, 48);
+      background: rgb(219, 107, 16);
+      text-align: center;
+    }
+    img { display: block; margin: 80px auto; }
+input { display: none; }
+label {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  background: rgb(231, 235, 8);
+  border: 5px solid rgb(162, 172, 24);
+}
+input#zvetseni:checked ~ img { transform: scale(120%); }
+input#otoceni:checked ~ img { transform: rotate(90deg); }
+
+
+label:hover {
+    background: red;
+  }
+
+  input:checked + label {
+    background: green;
+    color: white;
+  }
+  #velky:checked ~ img {
+    transform: scale(1.5);
+    filter: none;
+  }
+  /* Transformace */
+  #scale:checked ~ img {
+    transform: scale(0.5);
+    filter: none;
+  }
+
+  #skew:checked ~ img {
+    transform: skew(30deg, 20deg);
+    filter: none;
+  }
+
+  #translate:checked ~ img {
+    transform: translate(120px, 50px);
+    filter: none;
+  }
+
+  #mirror:checked ~ img {
+    transform: scaleX(-1);
+    filter: none;
+  }
+
+  /* Filtry */
+  #blur:checked ~ img {
+    transform: none;
+    filter: blur(5px);
+  }
+
+  #brightness:checked ~ img {
+    transform: none;
+    filter: brightness(250%);
+  }
+
+  #grayscale:checked ~ img {
+    transform: none;
+    filter: grayscale(100%);
+  }
+
+  #sepia:checked ~ img {
+    transform: none;
+    filter: sepia(100%);
+  }
+
+  /* Reset */
+  #reset:checked ~ img {
+    transform: none;
+    filter: none;
+  }
+</style>
+</head>
+<body>
+
+    <input type="radio" name="effect" id="velky">
+    <label for="velky">Zvětšit</label>
+
+<input type="radio" name="effect" id="scale">
+<label for="scale">Zmenšit</label>
+
+<input type="radio" name="effect" id="skew">
+<label for="skew">Zkosit</label>
+
+<input type="radio" name="effect" id="translate">
+<label for="translate">Posun</label>
+
+<input type="radio" name="effect" id="mirror">
+<label for="mirror">Zrcadlit</label>
+
+<input type="radio" name="effect" id="blur">
+<label for="blur">Rozostření</label>
+
+<input type="radio" name="effect" id="brightness">
+<label for="brightness">Jas</label>
+
+<input type="radio" name="effect" id="grayscale">
+<label for="grayscale">Šedá</label>
+
+<input type="radio" name="effect" id="sepia">
+<label for="sepia">Sepia</label>
+
+<input type="radio" name="effect" id="reset" checked>
+<label for="reset">Reset</label>
+<img src="https://placecats.com/300/200" alt="Obrázek">
+
+</body>
+</html>
+
+
+
+</body>
+</html>
